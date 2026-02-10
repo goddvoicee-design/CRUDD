@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% block title %}Update Employee{% endblock %}
+
+{% block body %}
+<div class="container my-5">
+  <div class="card shadow-sm">
+    <div class="card-body">
+
+      <h3 class="text-center mb-4">Update Employee</h3>
+
+      <form method="POST">
+        <div class="mb-3">
+          <label class="form-label">Full Name</label>
+          <input type="text" class="form-control" name="name" value="{{ employee.name }}" required>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label">Email Address</label>
+          <input type="email" class="form-control" name="email" value="{{ employee.email }}" required>
+        </div>
+
+        <div class="text-center">
+          <button class="btn btn-success px-4">Update</button>
+          <a href="/" class="btn btn-secondary ms-2">Cancel</a>
+        </div>
+      </form>
+
+    </div>
+  </div>
+</div>
+{% endblock %}
